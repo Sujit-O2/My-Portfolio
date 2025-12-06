@@ -73,6 +73,42 @@ export const RESUME_DATA: ResumeData = {
   ],
   projects: [
     {
+      title: "O2_Anime_Waifu-Mobile-App",
+      subtitle: "Full-Stack / Mobile App",
+      period: "11/2025 – 12/2025",
+      description: "GitHub repository for a mobile anime waifu app. Features interactive UI and backend integration.",
+      tags: ["Flutter", "Dart", "Firebase", "GitHub"]
+    },
+    {
+      title: "Resume-Checker",
+      subtitle: "Backend & Web",
+      period: "11/2025 – 12/2025",
+      description: "A resume checking application backend built with Spring Boot and integrated with REST APIs.",
+      tags: ["Spring Boot", "Java", "REST APIs", "GitHub"]
+    },
+    {
+      title: "AgentAi ChatBot",
+      subtitle: "AI / Backend",
+      period: "11/2025",
+      description: "Chatbot AI project built with Java and integrated APIs for interactive chat functionality.",
+      tags: ["Java", "AI", "REST APIs"]
+    },
+    {
+      title: "File-Encryption-And-Decryption_AES",
+      subtitle: "Security Tool",
+      period: "11/2025",
+      description: "AES-based file encryption and decryption tool built in Java for secure data handling.",
+      tags: ["Java", "AES Encryption", "File Handling"]
+    },
+    {
+      title: "Quiz-Game-Backend-SB",
+      subtitle: "Backend / Spring Boot",
+      period: "11/2025",
+      description: "Quiz game backend built using Spring Boot with REST APIs and database integration.",
+      tags: ["Spring Boot", "Java", "REST APIs", "MySQL"]
+    },
+  
+    {
       title: "Complaint Management System",
       subtitle: "Backend (Spring Boot)",
       period: "10/2025 – 11/2025",
@@ -80,12 +116,13 @@ export const RESUME_DATA: ResumeData = {
       tags: ["Spring Boot", "PostgreSQL", "JWT", "REST APIs"]
     },
     {
-      title: "E-Commerce Website",
-      subtitle: "Full-Stack (React & Java)",
+      title: "O2-Shop",
+      subtitle: "Full-Stack Web Application",
       period: "09/2025 – 10/2025",
-      description: "Full-stack site with secure JWT authentication, Razorpay integration, product browsing, cart, and checkout using Spring Boot, React, and MySQL.",
+      description: "E-commerce website with product browsing, cart, checkout, and secure JWT authentication.",
       tags: ["Spring Boot", "React", "MySQL", "Razorpay"]
     },
+    
     {
       title: "Stock Market Simulator",
       subtitle: "GUI Application",
@@ -118,7 +155,7 @@ export const RESUME_DATA: ResumeData = {
   skills: [
     {
       category: "Tools & Frameworks",
-      skills: ["Java Swing", "AWT", "JDBC", "JSP", "Postman", "Spring Boot", "Spring Security", "Git"]
+      skills: ["Java Swing", "AWT", "JDBC", "JSP", "Postman", "Spring Boot","Flutter", "Spring Security", "Git"]
     },
     {
       category: "Languages",
