@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sujit Swain | Java & Python Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              neutral: { 950: '#0a0a0a' }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            animation: {
+              'spin-slow': 'spin 10s linear infinite',
+              'reverse-spin': 'spin 15s linear infinite reverse',
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'flow-dark': 'flow-animation 15s ease infinite',
+              'flow-light': 'flow-animation 15s ease infinite',
+              'shimmer': 'shimmer 4s linear infinite',
+            },
+            keyframes: {
+              'flow-animation': {
+                '0%': { 'background-position': '0% 50%' },
+                '50%': { 'background-position': '100% 50%' },
+                '100%': { 'background-position': '0% 50%' }
+              },
+              'shimmer': {
+                'to': { 'background-position': '200% center' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Inter', sans-serif; cursor: none; }
+      h1, h2, h3, .font-mono { font-family: 'JetBrains Mono', monospace; }
+      
+      html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: #e11d48; }
+
+      .animate-flow-dark {
+        background-size: 400% 400%;
+        background-image: linear-gradient(-45deg,#0a0a0a,#1a0505,#0a0a0a,#051a05,#0a0a0a);
+      }
+      
+      .animate-flow-light {
+        background-size: 400% 400%;
+        background-image: linear-gradient(-45deg,#f8fafc,#fef2f2,#f8fafc,#f0fdf4,#f8fafc);
+      }
+
+      .glitch { position: relative; mix-blend-mode: hard-light; }
+      .glitch::before, .glitch::after {
+        content: attr(data-text);
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+      }
+      .dark .glitch::before, .dark .glitch::after { background: #0a0a0a; }
+      .glitch::before { left: 2px; text-shadow: -2px 0 #e11d48; clip: rect(44px, 450px, 56px, 0); animation: glitch-anim 5s infinite linear alternate-reverse; }
+      .glitch::after { left: -2px; text-shadow: -2px 0 #10b981; clip: rect(44px, 450px, 56px, 0); animation: glitch-anim2 5s infinite linear alternate-reverse; }
+
+      @keyframes glitch-anim {
+        0% { clip: rect(42px, 9999px, 44px, 0); }
+        100% { clip: rect(4px, 9999px, 91px, 0); }
+      }
+      @keyframes glitch-anim2 {
+        0% { clip: rect(65px, 9999px, 100px, 0); }
+        100% { clip: rect(38px, 9999px, 49px, 0); }
+      }
+
+      .cyber-grid {
+        background-image: linear-gradient(to right, rgba(225, 29, 72, 0.1) 1px, transparent 1px),
+                          linear-gradient(to bottom, rgba(16, 185, 129, 0.1) 1px, transparent 1px);
+        background-size: 40px 40px;
+        transform: perspective(500px) rotateX(60deg);
+        animation: grid-move 20s linear infinite;
+        opacity: 0.3;
+      }
+      @keyframes grid-move { 0% { background-position: 0 0; } 100% { background-position: 0 40px; } }
+
+      .laser-beam {
+        width: 2px;
+        background: linear-gradient(to bottom, #e11d48, #10b981);
+        box-shadow: 0 0 15px #e11d48, 0 0 20px #10b981;
+        animation: beam-pulse 2s infinite alternate;
+      }
+      @keyframes beam-pulse { 0% { opacity: 0.5; } 100% { opacity: 1; box-shadow: 0 0 20px #e11d48, 0 0 10px #10b981; } }
+
+      .quantum-wrapper { position: absolute; width: 300px; height: 300px; transform-style: preserve-3d; pointer-events: none; }
+      .quantum-core {
+        position: absolute; top: 50%; left: 50%; width: 60px; height: 60px;
+        background: radial-gradient(circle, #fff, #e11d48);
+        border-radius: 50%; transform: translate(-50%, -50%);
+        box-shadow: 0 0 50px #e11d48, inset 0 0 20px #fff;
+        animation: core-breathe 3s ease-in-out infinite;
+      }
+      .quantum-ring { position: absolute; top: 50%; left: 50%; border-radius: 50%; border: 2px dashed rgba(16, 185, 129, 0.3); transform: translate(-50%, -50%); transform-style: preserve-3d; }
+      .qr-1 { width: 140px; height: 140px; animation: spin-3d-1 10s linear infinite; }
+      .qr-2 { width: 220px; height: 220px; animation: spin-3d-2 15s linear infinite reverse; }
+      @keyframes spin-3d-1 { from { transform: translate(-50%, -50%) rotateX(70deg) rotateZ(0deg); } to { transform: translate(-50%, -50%) rotateX(70deg) rotateZ(360deg); } }
+      @keyframes spin-3d-2 { from { transform: translate(-50%, -50%) rotateY(60deg) rotateZ(0deg); } to { transform: translate(-50%, -50%) rotateY(60deg) rotateZ(360deg); } }
+      @keyframes core-breathe { 0%, 100% { transform: translate(-50%, -50%) scale(0.9); } 50% { transform: translate(-50%, -50%) scale(1.1); box-shadow: 0 0 70px #e11d48; } }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "framer-motion": "https://esm.sh/framer-motion@^12.29.2",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="dark:bg-neutral-950 bg-slate-50 dark:text-neutral-200 text-slate-800 antialiased overflow-x-hidden selection:bg-rose-500/30 selection:text-rose-200">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
